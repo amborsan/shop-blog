@@ -141,3 +141,10 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Runtime-generated uploads (the read-only legacy catalog remains versioned)
+backend/uploads/blog/
+backend/uploads/posts/
+backend/uploads/products/
+backend/uploads/users/
+backend/uploads/legacy/**/*.php
